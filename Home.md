@@ -5,7 +5,7 @@ Trying to minimize the overlaps between heroes, let's keep this list up to date.
 - Hero Name -> Github User
 - Hero Name -> Github User
 
-⭐️⭐️⭐️ Heroes
+3★ Heroes
 
 - [ ] Adlay -> 
 - [ ] Aither -> Triharder-E7
@@ -54,7 +54,7 @@ Trying to minimize the overlaps between heroes, let's keep this list up to date.
 - [ ] Tieria -> 
 - [ ] Wanda -> 
 
-⭐️⭐️⭐️⭐️ Heroes
+4★ Heroes
 
 - [ ] Achates -> 
 - [ ] Shooting Star Achates -> 
@@ -96,7 +96,7 @@ Trying to minimize the overlaps between heroes, let's keep this list up to date.
 - [ ] Surin ->
 - [ ] Zerato -> 
 
-⭐️⭐️⭐️⭐️⭐️ Heroes
+5★ Heroes
 
 - [ ] Aramintha ->
 - [ ] Baal & Sezan ->  
