@@ -1,0 +1,129 @@
+Trying to minimize the overlaps between heroes, let's keep this list up to date.
+
+
+- Hero Name -> Github User
+- Hero Name -> Github User
+- Hero Name -> Github User
+
+3* Heroes
+
+- [ ] Adlay -> 
+- [ ] Aither -> Triharder-E7
+- [ ] Alexa -> 
+- [ ] Arowell -> 
+- [ ] Azalea -> 
+- [ ] Bask -> 
+- [ ] Butcher Corps Inquistor -> 
+- [ ] Carmainerose -> 
+- [ ] Carrot -> 
+- [ ] Celeste -> 
+- [ ] Church of Ilryos Axe -> 
+- [ ] Doris -> 
+- [ ] Elson -> 
+- [ ] Enott -> 
+- [ ] Gloomyrain ->
+- [ ] Gunther ->  
+- [ ] Hazel -> 
+- [ ] Helga -> 
+- [ ] Hurado ->
+- [ ] Jecht ->  
+- [ ] Jena -> 
+- [ ] Judith ->
+- [ ] Kikirat v2 -> 
+- [ ] Kiris -> 
+- [ ] Kluri -> 
+- [ ] Falconer Kluri -> 
+- [ ] Lorina -> 
+- [ ] Commander Lorina -> 
+- [ ] Mirsa -> 
+- [ ] Mistychain -> 
+- [ ] Montmorancy -> 
+- [ ] Mucacha -> 
+- [ ] Nemunas -> 
+- [ ] Otillie -> 
+- [ ] Pearlhorizon -> 
+- [ ] Pyllis -> 
+- [ ] Ras -> Done
+- [ ] Requiemroar -> 
+- [ ] Rikoris -> 
+- [ ] Rima -> 
+- [ ] Roozid -> 
+- [ ] Sven -> 
+- [ ] Taranor Guard -> 
+- [ ] Taranor Royal Guard -> 
+- [ ] Tieria -> 
+- [ ] Wanda -> 
+
+4* Heroes
+
+- [ ] Achates -> 
+- [ ] Shooting Star Achates -> 
+- [ ] Guider Aither -> 
+- [ ] Angelica -> 
+- [ ] Armin -> 
+- [ ] Crimson Armin -> 
+- [ ] Cartuja -> 
+- [ ] Assassin Cartuja -> 
+- [x] Cidd -> Done
+- [ ] Clarissa -> 
+- [ ] Coli -> 
+- [ ] Assassin Coli -> 
+- [ ] Corvus -> 
+- [ ] Crozet -> 
+- [ ] Dingo -> 
+- [ ] Dominiel -> 
+- [ ] Challenger Dominiel -> 
+- [ ] Karin -> 
+- [ ] Blood Blade Karin -> 
+- [ ] Leo -> 
+- [ ] Lots -> 
+- [ ] Auxiliary Lots -> 
+- [ ] Maya -> 
+- [ ] Fighter Maya -> 
+- [ ] Mercedes -> 
+- [ ] Celestial Mercedes -> 
+- [ ] Purrgis -> 
+- [ ] General Purrgis -> 
+- [ ] Rin -> 
+- [ ] Romann -> 
+- [ ] Rose -> 
+- [ ] Shadow Rose -> 
+- [ ] Schuri -> 
+- [ ] Watcher Schuri -> 
+- [ ] Serila -> 
+- [ ] Silk -> 
+- [ ] Wanderer Silk -> 
+- [ ] Surin ->
+- [ ] Zerato -> 
+
+5* Heroes
+
+- [ ] Aramintha ->
+- [ ] Baal & Sezan ->  
+- [ ] Basar -> 
+- [x] Cecilia -> Done
+- [ ] Charlotte -> 
+- [ ] Chloe -> 
+- [ ] Dark Corvus -> 
+- [ ] Destina -> 
+- [ ] Diene -> rapvil
+- [ ] Haste ->  
+- [ ] Iseria -> 
+- [ ] Ken -> 
+- [x] Martial Artist Ken -> Done 
+- [ ] Judge Kise -> kmalone86
+- [ ] Krau -> 
+- [ ] Ludwig -> 
+- [ ] Luna -> 
+- [ ] Nilgal -> 
+- [ ] Ravi -> 
+- [ ] Ruele of Light ->
+- [ ] Sez -> 
+- [ ] Sigret -> 
+- [ ] Tenebria -> 
+- [ ] Specter Tenebria -> 
+- [ ] Tywin -> Zordas
+- [ ] Vildred -> 
+- [x] Arbiter Vildred -> Done
+- [ ] Yufine -> 
+- [ ] Yuna -> 
